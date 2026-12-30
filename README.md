@@ -1,4 +1,4 @@
-# SDRplay RX Bridge — Beta Releases
+# SDRplay RX Bridge
 
 Windows installer downloads for the **SDRplay RX Bridge** — a Qt6 C++
 application that adds wideband Q65 reception for **WS-MAP** / **EME65**
@@ -23,22 +23,19 @@ Author: **Andreas Junge, N6NU** &lt;<n6nu@arrl.net>&gt;.
 
 ---
 
-## Current build
+## Current release: v3.1.16
 
-V3 is close to release, and the current build is well ahead of the
-published releases below:
+Download: **[sdrplay-rx-bridge-3.1.16-setup.exe](https://github.com/n6nu/sdrplay-rx-bridge/releases/download/v3.1.16/sdrplay-rx-bridge-3.1.16-setup.exe)**
+([release notes and source](https://github.com/n6nu/sdrplay-rx-bridge/releases/tag/v3.1.16))
 
-**[sdrplay-rx-bridge-3.1.16-setup.exe](https://bridges.n6nu.org/beta/sdrplay-rx-bridge-3.1.16-setup.exe)**
-
-Prefer it over the releases listed below: every installer up to and including v2.1.1 was packaged without the
-Microsoft Visual C++ runtime, so on a clean Windows machine it starts and
-closes again immediately. Installing the Microsoft Visual C++
-Redistributable cures that. The current build
-bundles the runtime.
+This is the first official release of the V3 series. Please don't use v2.1.1
+or older any more: those installers were packaged without the Microsoft
+Visual C++ runtime, so on a clean Windows machine they start and close again
+immediately. v3.1.16 includes the runtime.
 
 ---
 
-## Release v1.2.7
+## Older release — v1.2.7
 
 Download: **[sdrplay-rx-bridge-1.2.7-setup.exe](https://github.com/n6nu/sdrplay-rx-bridge/releases/download/v1.2.7/sdrplay-rx-bridge-1.2.7-setup.exe)**
 
